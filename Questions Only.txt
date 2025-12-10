@@ -1,0 +1,76 @@
+What is Technology?
+How many tables you created for Flight Booking?
+Can you explain the process and technical flow?
+
+
+IN CDS view show me the Metadata extension and add the filter to specific filed
+@UI.selectionField 
+
+
+What Troubleshooting steps you follow to Activate Function Module?
+What is difference in Table of and Standard Table of in Data definition in ABAP?
+
+What is Internal Table  ?
+What is Work Area?
+
+Explain Structure and functionality of Internal Table
+
+How to check your service availability?
+How to check Service Failure Logs/ Dumps?
+
+
+What SAPUi5?
+What is Controls in SAPUi5?
+Explain Architecture of SAPUi5?
+What is MVC?
+(Design Pattern to follow architecture to develop application)
+
+How to declare/Define View?
+What is namespace alias in View?
+
+What is HTML? 
+What is DOM?
+What is CSS?
+
+What is JavaScript?
+implicit Objects into JavaScript?
+How to create HTML Element using JavaScript?
+What is prototype in JS?
+
+What is use of sap.ui.define in SAPUi5?
+How to map Controller to View in SAPUi5?
+What is this.getOwnerComponent().
+
+Types of Models?
+Types of Binding and its difference?
+Mode of Binding in Models
+
+What is jQuery?
+Syntax of jQuery?
+What is AJAX?
+What are states of XMLHTTPRequest object?
+
+What is Reports in ABAP?
+What is difference between Parameter and Data?
+What is difference between Do and Do n Time Loop in ABAP?
+What is difference between exit, continue, stop in ABAP?
+What is Design Pattern?
+
+What is use of Form Tag?
+What is get, post in form?
+What is Action, Method in Form?
+
+What is cardinality?
+Explain with Example 0..1 Cardinality?
+
+What challenges you faced in Project Developed ?
+
+==================== OData Related questions ======================
+What is difference between Entity and EntitySet? (Entity and EntitySet is collections)
+
+Life Cycle methods of SAPUi5?
+How to add button to View?
+
+How to create N...N relationship questions?
+
+

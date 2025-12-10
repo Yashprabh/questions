@@ -1,0 +1,126 @@
+		THIS SATURDAY YOU HAVE VIVA FOR OVER ALL TECHNICAL STUFF
+		YOU LEEARNED IN LAST 2.4 MONTHS
+
+		NEXT SATURDAY ALSO WE HAVE CLASS (EXTRA- FROM MY SIDE)
+		this is to again discuss on TOPICS which you have Questions about
+
+		ABAP- DDIC Concepts  RFC/BAPI t-code
+		Reports, ST22, su01, se93, se11, se16, se12, sm30
+		/IWFND/maint_service
+
+		what is TABLE TYPE, Structure, Data Element, Domain?
+		What is difference in between them?
+
+		Domain is actual data type which holds the Data in memory.
+		Data Element is semantic representation of Domain in ABAP DDIC.
+	
+		Structure is holding multiple Data Elements under one label. 
+		Table Type hold the structure repeatedly in DDIC.
+
+
+	ALL DDIC Objects will be processed to Database on ACTIVATION only.
+=====================================================================================
+	HTML	What is HTML?
+		DOM, Root <html> <head> <body> <p> <table> <li> <ui>
+
+	CSS	id, class, Elements, Pseudo-class <T>:hover mouse
+
+	JavaScript- What is JavaScript?
+	High Level Programming Language, It is Client Side Scripting Language
+(Manipulating DOM Object) Used to provide Dynamic Functionality to Web Page Elements
+	It is used to connect to Server asynchronously (AJAX)
+
+	NodeJS- JavaScript can be used on Server side.		
+	JavaScript Inbuilt (Implicit) Objects (Data Types)
+		document windows navigation history 
+Data Types:
+		String, Number, Object, Symbol, Undefined, Null, Date, Boolean, BigInt
+
+			String myDetails = new String("Welcome");
+			Object obj = new Object();
+			
+				var myDetails {
+					"myname" : "Swapnil",
+					"lname" : "Shelke'	
+						}
+			myDetails.myname 
+
+public class Car{
+String carName;
+String carBrand;
+float valueOfCar;
+String materialOfCar;
+
+public getCarName()
+public getCarBrand()
+public getValueOfCar()
+public getMaterialOfCar()
+
+	}
+	Car c = new Car("BMW");
+	c.getCarName();
+========================================================
+jQuery	JS Framework, available for Public use, 
+	
+	$(<#ID/.CLASS/ELEMENT>). is syntax for 
+	$(".checkEvents").onClick(function(oEvent){
+});
+========================================================
+sapui5 - earlier they used jQuery for building functionality of SAPUi
+but now it is obsoleted..
+
+========================================================
+OpenUi5/SAPUi5
+	1. It is JavaScript based library to create website using MVC design pattern
+	2. It is proprietary of SAP Labs
+	3. Reach user interface, 
+
+<!--  -->
+ABAP-SQL 6-7 questions
+HTML 7 questions
+jQuery /AJAX Calls
+---------------------------------------------------------
+	PRESENTING SOMETHING
+		PROBLEM STATEMENT - Over all picture of Mining Sites NOT available to Management
+			Clear On IDEA how your solution solves my Problem Statement
+		PROCESS FLOW /DFD/
+			- Existing Flow of Application/Process
+			- Enhance our Process with your POC
+		Technical Enhancement will you do in existing infrastructure-
+			- SAP ECC -7.2 ==> S/4 HANA - (Optional)
+
+		Design- Improvement in Process--- Diagram 
+		Implementation- 
+			Code wise... why you have written this line?
+					What is the purpose?
+					Show the code and explain?
+
+-----------------------------------------------------------------------
+ABAP
+	- DDIC, Function Module, FG, Reports
+OData
+	- Entity, EntitySet, CRUD, MPC, DPC + MPC_EXT, DPC_EXT Classes (ABAP Code, ABAP Classes)
+
+CDS
+	- View, Artifacts in CDS- Projection, Parameters, Service Definition, Meta Data Extension, Service Binding, Authorization, Behavior Definition, Access Control
+
+HTML
+	DOM
+
+CSS
+	Formatting to web pages
+
+JavaScript
+	Manipulation of DOM and provide Dynamic Behavior to DOM in Web Pages, also to communicate to Server asynchronously
+
+jQuery
+	- Library... of JS 
+	- AJAX
+
+NodeJS	- JavaScript on Server Side 
+
+SAPUi5
+	- 
+Fiori- is Group of Applications developed using SAPUi5 library and managed under SAP provided Guidelines
+	- Fiori is set of Guidelines to handle all SAPUi5 applications as enterprise solutions.
+====================================================================================
